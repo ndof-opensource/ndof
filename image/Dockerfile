@@ -12,7 +12,7 @@
 
 # Digest-pinned so the build's only external input is explicit; Dependabot
 # (docker ecosystem) opens PRs when Canonical publishes a newer 24.04 image.
-FROM ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+FROM ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
 
 # ---- pinned toolchain versions ----------------------------------------------
 ARG GCC_MAJOR=14
